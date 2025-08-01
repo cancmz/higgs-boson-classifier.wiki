@@ -59,4 +59,5 @@ Despite the dataset being **imbalanced**, with more background events than signa
 
 The model demonstrates strong capability in classifying Higgs boson events.  
 Its high AUC and reasonable accuracy, combined with thoughtful preprocessing and tuning, support its effectiveness for downstream use or further deployment.
+
 Next: [Future Work →](./Future-Work)
