@@ -10,7 +10,7 @@ The **ROC (Receiver Operating Characteristic) curve** was plotted to analyze the
 
 - The model achieved an **AUC (Area Under Curve)** score of approximately **0.908**, indicating strong discriminative power between signal (`1`) and background (`0`) events.
 
-![ROC Curve](../images/roc_curve.png)
+![ROC Curve](images/roc_curve.png)
 
 > AUC close to 1.0 indicates a high-quality model.  
 > In our case, the model performs well despite class imbalance in the dataset.
@@ -26,7 +26,7 @@ The confusion matrix illustrates the count of true/false positives and negatives
 | **Actual: 0** | True Negative (TN) | False Positive (FP) |
 | **Actual: 1** | False Negative (FN) | True Positive (TP) |
 
-![ROC Curve](../images/matrix.png)
+![ROC Curve](images/matrix.png)
 
 The matrix is displayed using `ConfusionMatrixDisplay`, with the labels `"Background (0)"` and `"Signal (1)"`.
 
