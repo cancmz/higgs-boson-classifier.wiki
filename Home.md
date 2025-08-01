@@ -24,8 +24,6 @@ We aim for high performance in terms of:
 
 This dataset was originally part of a CERN collaboration challenge and is publicly available via Kaggle. It simulates proton-proton collision events based on real experimental parameters.
 
-[See Dataset Description →](./Dataset-Description)
-
 ## Repository Contents
 
 - `notebooks/` — Jupyter notebook with full pipeline  
